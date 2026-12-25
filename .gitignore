@@ -1,0 +1,28 @@
+# Private or generated files never belong here
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.mobileprovision
+*.log
+*.zip
+*.app
+*.exe
+*.blend
+__pycache__/
+.vscode/
+.idea/
+.vs/
+
+# Unity
+Library/
+Temp/
+Logs/
+UserSettings/
+Builds/
+*.csproj
+*.sln
