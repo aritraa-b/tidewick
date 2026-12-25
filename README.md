@@ -20,8 +20,7 @@ leave on the seabed, the sea changes and gives back.
 - **Creative direction:** the look, the feel and the story. I played the game as it grew, and decided what stayed, what changed and what went.
 - **The keeper:** I modelled the main character in Blender.
 
-The game was made with Unity, Blender and **generative AI tools**. The AI tools were used to make the code, texts, models, textures, music and
-sounds, under my direction. That includes the code in this repository.
+Made in Unity and Blender. I directed everything else, code included, and made it with generative AI tools.
 
 ![The keeper in Blender: from the front, as a wireframe, and from the back](Media/keeper.jpg)
 
