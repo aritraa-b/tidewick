@@ -10,7 +10,7 @@ leave on the seabed, the sea changes and gives back.
 
 ![The same street, first on foot at low water, then by boat at high water](Media/one-place-two-worlds.gif)
 
-**Status:** version 0.9, played on macOS and Windows. Coming soon, free, to [itch.io](https://ariitra.itch.io).
+**[Play free on itch.io](https://ariitra.itch.io/tidewick)** · [Trailer](https://youtu.be/H1L86KywSvE) · Version 0.9 for macOS and Windows
 
 > This repository is a **showcase**: pictures, and a selection of the game's C# and shaders. Scenes, models, audio, story texts and
 > project settings are not included, so it is meant to be read, not opened as a Unity project.
